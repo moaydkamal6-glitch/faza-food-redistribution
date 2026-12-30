@@ -39,7 +39,7 @@ export default function RootLayout({
             <main className="flex-1">{children}</main>
             <footer className="border-t bg-white py-5 text-center text-sm text-slate-500">
               <div className="container mx-auto px-4 flex flex-col items-center gap-1">
-                <p>© 2027 فزعة (Faz&apos;a). جميع الحقوق محفوظة.</p>
+                <p>© 2027 فريق فزعة | Faz&apos;a Team. جميع الحقوق محفوظة.</p>
                 <p>
                   للتواصل:{" "}
                   <a
