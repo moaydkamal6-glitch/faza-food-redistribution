@@ -31,12 +31,26 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ar" dir="rtl" className={`${cairo.variable} ${inter.variable}`}>
-      <body className="min-h-screen bg-white text-slate-900 antialiased">
+     <body className="min-h-screen flex flex-col bg-white text-slate-900 antialiased">
         <LanguageProvider>
           <AuthProvider>
             <Navbar />
             <AnnouncementBanner />
-            <main>{children}</main>
+            <main className="flex-1">{children}</main>
+            <footer className="border-t bg-white py-5 text-center text-sm text-slate-500">
+              <div className="container mx-auto px-4 flex flex-col items-center gap-1">
+                <p>© 2027 فزعة (Faz&apos;a). جميع الحقوق محفوظة.</p>
+                <p>
+                  للتواصل:{" "}
+                  <a
+                    href="mailto:faza.jo.contact@gmail.com"
+                    className="underline hover:text-emerald-700"
+                  >
+                    faza.jo.contact@gmail.com
+                  </a>
+                </p>
+              </div>
+            </footer>
             <AppToaster />
           </AuthProvider>
         </LanguageProvider>
